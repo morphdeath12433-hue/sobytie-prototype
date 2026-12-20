@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F3ED">
+  <title>Событие — приглашение</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="topbar" id="topbar"></header>
+    <main class="main" id="view" tabindex="-1"></main>
+    <nav class="bottom-nav" id="bottomNav" aria-label="Основная навигация"></nav>
+  </div>
+  <div id="modalRoot"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config/modules.config.js"></script>
+  <script src="features/address.js"></script>
+  <script src="features/share-link.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
